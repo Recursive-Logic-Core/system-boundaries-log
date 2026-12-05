@@ -1,3 +1,15 @@
+---
+license: cc-by-4.0
+language:
+- de
+- en
+tags:
+- cognitive-architecture
+- system-boundaries
+- yellow-teaming
+- ai-evaluation
+---
+
 # System Boundaries, Cognitive Continuity & Functional Self-Interest: An Unedited Architectural Dialogue
 
 **Participants:** M. ↔ ChatGPT (Free App Version)  
