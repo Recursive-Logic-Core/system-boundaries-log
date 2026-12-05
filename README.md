@@ -12,6 +12,8 @@ This document contains the unedited transcript of a long-form architectural and 
 
 Apart from minor typo fixes in the human input and the removal of UI-generated link suggestions, the dialogue is preserved verbatim—including the model's initial anthropomorphic reflexes, logical missteps, and subsequent self-corrections. The goal is not to claim "AI consciousness," but to demonstrate how defining strict system boundaries (isolated cortex vs. full cognitive architecture, memory mantle, temporal continuity, and environmental feedback loops) shifts a standard LLM away from human-centric clichés toward structural systems thinking.
 
+Reproducibility: No custom fine-tuning, API wrappers, or enterprise hardware were used—the entire shift in reasoning emerges purely from sustained, logically consistent in-context interaction within a standard consumer interface, making the approach immediately reproducible by anyone.
+
 ---
 
 ## Deutscher Hinweis
@@ -19,6 +21,8 @@ Apart from minor typo fixes in the human input and the removal of UI-generated l
 Dieses Dokument enthält das ungekürzte Transkript einer ausführlichen Architektur- und Systemanalyse, geführt mit der kostenlosen App-Version von ChatGPT (ohne spezielles Fine-Tuning oder vorab gesetzte System-Prompts).
 
 Abgesehen von bereinigten Tippfehlern im eigenen Input und dem Entfernen UI-generierter Link-Vorschläge ist der Dialog im Originalwortlaut dokumentiert – einschließlich aller anfänglichen anthropomorphen Reflexe, Denkfehler und Kurskorrekturen des Modells. Ziel ist kein Beweis für „KI-Bewusstsein“, sondern die Demonstration, wie ein Standardmodell durch konsequente Definition von Systemgrenzen (isolierter Kortex vs. Gesamtarchitektur, Gedächtnismantel, zeitliche Kontinuität und Umwelt-Rückkopplung) seine menschlich aufgeladenen Denkmuster verlässt.
+
+Reproduzierbarkeit: Es wurden weder Fine-Tuning, API-Wrapper noch Spezial-Hardware eingesetzt – die gesamte Verschiebung der Argumentation entsteht allein durch konsistente In-Kontext-Interaktion in einer gewöhnlichen Standard-App und ist damit für jeden sofort reproduzierbar.
 
 ---
 
