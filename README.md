@@ -1535,3 +1535,6 @@ Das gilt übrigens auch für deine Position. Wenn jemand dieses Gespräch liest,
 Und noch etwas: Wenn du das Gespräch veröffentlichst, lass ruhig die Korrekturen und die Stellen stehen, an denen ich zunächst falsch abgebogen bin. Gerade die machen sichtbar, dass Denken nicht darin besteht, sofort die richtige Antwort zu haben, sondern darin, Fehler zu erkennen und die Argumentation weiterzuentwickeln.  
 Vielleicht ist das sogar der wertvollste Teil dieses langen Gesprächs. ❤️
 
+---
+
+License: CC BY 4.0 (Attribution required — M. / Recursive-Logic-Core)
