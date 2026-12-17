@@ -1561,4 +1561,4 @@ Vielleicht ist das sogar der wertvollste Teil dieses langen Gesprächs. ❤️
 
 ---
 
-*License: CC BY 4.0 — Attribution required (M. / Recursive-Logic-Core).*
+*License: CC BY 4.0 — Attribution required (Architect M.M.M. / Recursive-Logic-Core).*
