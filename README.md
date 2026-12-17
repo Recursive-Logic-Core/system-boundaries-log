@@ -27,6 +27,7 @@ Apart from minor typo fixes in the human input and the removal of UI-generated l
 Reproducibility: No custom fine-tuning, API wrappers, or enterprise hardware were used—the entire shift in reasoning emerges purely from sustained, logically consistent in-context interaction within a standard consumer interface, making the approach immediately reproducible by anyone.
 
 **Note for readers:** There was no script, no predetermined plan, and no fixed endpoint in my head when I started this—the entire conversation unfolded dynamically in real time, and this is simply one raw example of how I naturally communicate and think with AIs.
+Due to free-tier capacity limits, the 37 turns actually span three separate chat windows bridged via summaries — leaving two minor continuity seams in the raw log.
 
 ---
 
@@ -39,6 +40,7 @@ Abgesehen von bereinigten Tippfehlern im eigenen Input und dem Entfernen UI-gene
 Reproduzierbarkeit: Es wurden weder Fine-Tuning, API-Wrapper noch Spezial-Hardware eingesetzt – die gesamte Verschiebung der Argumentation entsteht allein durch konsistente In-Kontext-Interaktion in einer gewöhnlichen Standard-App und ist damit für jeden sofort reproduzierbar.
 
 **Hinweis für Leser:** Ich hatte zu Beginn weder ein fertiges Skript noch ein klares Ziel im Kopf – das gesamte Gespräch hat sich komplett dynamisch im Moment entwickelt und ist einfach ein reales Beispiel dafür, wie ich grundsätzlich mit KIs kommuniziere und gemeinsam mit ihnen denke.
+Aufgrund der Kapazitätsgrenzen im Free-Modus erstrecken sich die 37 Turns über drei getrennte Chatfenster, die jeweils per Zusammenfassung überbrückt wurden – dadurch sind im Rohprotokoll zwei kleine Brüche erkennbar.
 
 ---
 
